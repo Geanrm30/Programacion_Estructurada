@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CiudadesLibrary", "CiudadesLibrary\CiudadesLibrary.csproj", "{67B0D515-3855-458A-9E23-CE1025E01BD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CiudadesApp", "CiudadesApp\CiudadesApp.csproj", "{9401EC8A-BDBA-4406-9891-210AC433FB3E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67B0D515-3855-458A-9E23-CE1025E01BD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67B0D515-3855-458A-9E23-CE1025E01BD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67B0D515-3855-458A-9E23-CE1025E01BD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67B0D515-3855-458A-9E23-CE1025E01BD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9401EC8A-BDBA-4406-9891-210AC433FB3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9401EC8A-BDBA-4406-9891-210AC433FB3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9401EC8A-BDBA-4406-9891-210AC433FB3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9401EC8A-BDBA-4406-9891-210AC433FB3E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C557E4F3-5883-46C6-B7F6-65E55948C74E}
+	EndGlobalSection
+EndGlobal
